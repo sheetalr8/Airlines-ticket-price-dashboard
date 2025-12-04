@@ -23,5 +23,3 @@ To provide a clear and interactive way to explore how different variables affect
 1. Download the `.pbix` file.
 2. Open it in **Power BI Desktop**.
 3. Interact with filters and visuals to explore pricing insights.
-✅ Description in 2–3 lines
-Just let me know!
